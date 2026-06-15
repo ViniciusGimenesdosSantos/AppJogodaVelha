@@ -1,6 +1,6 @@
 # MauiAppJogoDaVelha
 
-Aplicativo desenvolvido em **.NET MAUI** para a disciplina de Desenvolvimento Mobile da FATEC Jahu. Implementa o clássico **Jogo da Velha (Tic-Tac-Toe)** para dois jogadores no mesmo dispositivo.
+Aplicativo desenvolvido em **.NET MAUI** para a disciplina de Programação para Dispositivos Móveis II da FATEC Jahu. Implementa o clássico **Jogo da Velha (Tic-Tac-Toe)** para dois jogadores no mesmo dispositivo.
 
 ## Funcionamento do App
 
