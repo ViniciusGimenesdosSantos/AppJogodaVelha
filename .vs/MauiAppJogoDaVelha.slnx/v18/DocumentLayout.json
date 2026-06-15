@@ -1,0 +1,56 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\vinic\\source\\repos\\MauiAppJogoDaVelha\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8CFF5376-66E0-F327-16B5-827B6C063FD6}|MauiAppJogoDaVelha\\MauiAppJogoDaVelha.csproj|c:\\users\\vinic\\source\\repos\\mauiappjogodavelha\\mauiappjogodavelha\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8CFF5376-66E0-F327-16B5-827B6C063FD6}|MauiAppJogoDaVelha\\MauiAppJogoDaVelha.csproj|solutionrelative:mauiappjogodavelha\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CFF5376-66E0-F327-16B5-827B6C063FD6}|MauiAppJogoDaVelha\\MauiAppJogoDaVelha.csproj|c:\\users\\vinic\\source\\repos\\mauiappjogodavelha\\mauiappjogodavelha\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{8CFF5376-66E0-F327-16B5-827B6C063FD6}|MauiAppJogoDaVelha\\MauiAppJogoDaVelha.csproj|solutionrelative:mauiappjogodavelha\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "C:\\Users\\vinic\\source\\repos\\MauiAppJogoDaVelha\\MauiAppJogoDaVelha\\MainPage.xaml",
+              "RelativeDocumentMoniker": "MauiAppJogoDaVelha\\MainPage.xaml",
+              "ToolTip": "C:\\Users\\vinic\\source\\repos\\MauiAppJogoDaVelha\\MauiAppJogoDaVelha\\MainPage.xaml",
+              "RelativeToolTip": "MauiAppJogoDaVelha\\MainPage.xaml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAACgAAABXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-04T19:18:25.996Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\vinic\\source\\repos\\MauiAppJogoDaVelha\\MauiAppJogoDaVelha\\MainPage.xaml.cs",
+              "RelativeDocumentMoniker": "MauiAppJogoDaVelha\\MainPage.xaml.cs",
+              "ToolTip": "C:\\Users\\vinic\\source\\repos\\MauiAppJogoDaVelha\\MauiAppJogoDaVelha\\MainPage.xaml.cs",
+              "RelativeToolTip": "MauiAppJogoDaVelha\\MainPage.xaml.cs",
+              "ViewState": "AgIAAF8AAAAAAAAAAADwv3kAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T19:18:57.147Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
